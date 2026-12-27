@@ -1,0 +1,6 @@
+{
+  "name": "ShaqoHub",
+  "description": "Connecting Somali Talent With Opportunities — Somali Job Recruitment and Career Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
